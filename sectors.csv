@@ -1,0 +1,501 @@
+company,sector,year
+Lozark,Finance,1980
+Lozark,Technology,1980
+Lozark,Technology,1981
+Lozark,Technology,1981
+Lozark,Finance,1982
+Lozark,Technology,1982
+Lozark,Health Care,1983
+Lozark,Health Care,1983
+Lozark,Health Care,1984
+Lozark,Technology,1984
+Lozark,Health Care,1985
+Lozark,Health Care,1985
+Lozark,Finance,1986
+Lozark,Health Care,1986
+Lozark,Technology,1987
+Lozark,Finance,1987
+Lozark,Finance,1988
+Lozark,Health Care,1988
+Lozark,Technology,1989
+Lozark,Health Care,1989
+Lozark,Finance,1990
+Lozark,Technology,1990
+Lozark,Health Care,1991
+Lozark,Health Care,1991
+Lozark,Technology,1992
+Lozark,Health Care,1992
+Lozark,Technology,1993
+Lozark,Health Care,1993
+Lozark,Technology,1994
+Lozark,Health Care,1994
+Lozark,Technology,1995
+Lozark,Finance,1995
+Lozark,Finance,1996
+Lozark,Health Care,1996
+Lozark,Health Care,1997
+Lozark,Health Care,1997
+Lozark,Health Care,1998
+Lozark,Finance,1998
+Lozark,Technology,1999
+Lozark,Technology,1999
+Lozark,Finance,2000
+Lozark,Health Care,2000
+Lozark,Finance,2001
+Lozark,Technology,2001
+Lozark,Finance,2002
+Lozark,Technology,2002
+Lozark,Technology,2003
+Lozark,Finance,2003
+Lozark,Health Care,2004
+Lozark,Technology,2004
+Lozark,Health Care,2005
+Lozark,Health Care,2005
+Lozark,Technology,2006
+Lozark,Technology,2006
+Lozark,Technology,2007
+Lozark,Finance,2007
+Lozark,Technology,2008
+Lozark,Technology,2008
+Lozark,Finance,2009
+Lozark,Health Care,2009
+Lozark,Technology,1980
+Lozark,Technology,1980
+Lozark,Health Care,1981
+Lozark,Finance,1981
+Lozark,Health Care,1982
+Lozark,Health Care,1982
+Lozark,Technology,1983
+Lozark,Finance,1983
+Lozark,Technology,1984
+Lozark,Finance,1984
+Lozark,Finance,1985
+Lozark,Technology,1985
+Lozark,Finance,1986
+Lozark,Finance,1986
+Lozark,Finance,1987
+Lozark,Finance,1987
+Lozark,Finance,1988
+Lozark,Finance,1988
+Lozark,Technology,1989
+Lozark,Finance,1989
+Lozark,Finance,1990
+Lozark,Technology,1990
+Lozark,Health Care,1991
+Lozark,Finance,1991
+Lozark,Health Care,1992
+Lozark,Technology,1992
+Lozark,Technology,1993
+Lozark,Finance,1993
+Lozark,Finance,1994
+Lozark,Finance,1994
+Lozark,Health Care,1995
+Lozark,Technology,1995
+Lozark,Finance,1996
+Lozark,Health Care,1996
+Lozark,Health Care,1997
+Lozark,Technology,1997
+Lozark,Health Care,1998
+Lozark,Technology,1998
+Lozark,Finance,1999
+Lozark,Technology,1999
+Evercorp,Health Care,1980
+Evercorp,Technology,1980
+Evercorp,Finance,1981
+Evercorp,Finance,1981
+Evercorp,Finance,1982
+Evercorp,Finance,1982
+Evercorp,Technology,1983
+Evercorp,Health Care,1983
+Evercorp,Technology,1984
+Evercorp,Health Care,1984
+Evercorp,Health Care,1985
+Evercorp,Health Care,1985
+Evercorp,Technology,1986
+Evercorp,Technology,1986
+Evercorp,Technology,1987
+Evercorp,Finance,1987
+Evercorp,Finance,1988
+Evercorp,Health Care,1988
+Evercorp,Finance,1989
+Evercorp,Finance,1989
+Evercorp,Technology,1990
+Evercorp,Health Care,1990
+Evercorp,Finance,1991
+Evercorp,Health Care,1991
+Evercorp,Finance,1992
+Evercorp,Technology,1992
+Evercorp,Health Care,1993
+Evercorp,Health Care,1993
+Evercorp,Finance,1994
+Evercorp,Health Care,1994
+Evercorp,Finance,1995
+Evercorp,Health Care,1995
+Evercorp,Technology,1996
+Evercorp,Finance,1996
+Evercorp,Health Care,1997
+Evercorp,Finance,1997
+Evercorp,Finance,1998
+Evercorp,Technology,1998
+Evercorp,Health Care,1999
+Evercorp,Health Care,1999
+Evercorp,Health Care,2000
+Evercorp,Finance,2000
+Evercorp,Technology,2001
+Evercorp,Finance,2001
+Evercorp,Finance,2002
+Evercorp,Health Care,2002
+Evercorp,Technology,2003
+Evercorp,Technology,2003
+Evercorp,Finance,2004
+Evercorp,Technology,2004
+Evercorp,Finance,2005
+Evercorp,Finance,2005
+Evercorp,Finance,2006
+Evercorp,Health Care,2006
+Evercorp,Finance,2007
+Evercorp,Technology,2007
+Evercorp,Technology,2008
+Evercorp,Health Care,2008
+Evercorp,Finance,2009
+Evercorp,Health Care,2009
+Evercorp,Technology,1980
+Evercorp,Health Care,1980
+Evercorp,Finance,1981
+Evercorp,Finance,1981
+Evercorp,Health Care,1982
+Evercorp,Finance,1982
+Evercorp,Technology,1983
+Evercorp,Health Care,1983
+Evercorp,Health Care,1984
+Evercorp,Technology,1984
+Evercorp,Technology,1985
+Evercorp,Health Care,1985
+Evercorp,Technology,1986
+Evercorp,Health Care,1986
+Evercorp,Finance,1987
+Evercorp,Finance,1987
+Evercorp,Technology,1988
+Evercorp,Health Care,1988
+Evercorp,Health Care,1989
+Evercorp,Finance,1989
+Evercorp,Health Care,1990
+Evercorp,Health Care,1990
+Evercorp,Technology,1991
+Evercorp,Finance,1991
+Evercorp,Health Care,1992
+Evercorp,Health Care,1992
+Evercorp,Technology,1993
+Evercorp,Technology,1993
+Evercorp,Health Care,1994
+Evercorp,Technology,1994
+Evercorp,Health Care,1995
+Evercorp,Health Care,1995
+Evercorp,Technology,1996
+Evercorp,Technology,1996
+Evercorp,Technology,1997
+Evercorp,Technology,1997
+Evercorp,Finance,1998
+Evercorp,Health Care,1998
+Evercorp,Health Care,1999
+Evercorp,Health Care,1999
+Huels,Technology,1980
+Huels,Health Care,1980
+Huels,Health Care,1981
+Huels,Technology,1981
+Huels,Health Care,1982
+Huels,Finance,1982
+Huels,Health Care,1983
+Huels,Finance,1983
+Huels,Finance,1984
+Huels,Technology,1984
+Huels,Health Care,1985
+Huels,Health Care,1985
+Huels,Health Care,1986
+Huels,Technology,1986
+Huels,Finance,1987
+Huels,Technology,1987
+Huels,Technology,1988
+Huels,Technology,1988
+Huels,Finance,1989
+Huels,Finance,1989
+Huels,Technology,1990
+Huels,Finance,1990
+Huels,Health Care,1991
+Huels,Technology,1991
+Huels,Technology,1992
+Huels,Health Care,1992
+Huels,Finance,1993
+Huels,Health Care,1993
+Huels,Health Care,1994
+Huels,Technology,1994
+Huels,Technology,1995
+Huels,Health Care,1995
+Huels,Technology,1996
+Huels,Finance,1996
+Huels,Technology,1997
+Huels,Technology,1997
+Huels,Technology,1998
+Huels,Technology,1998
+Huels,Health Care,1999
+Huels,Finance,1999
+Huels,Finance,2000
+Huels,Finance,2000
+Huels,Finance,2001
+Huels,Technology,2001
+Huels,Technology,2002
+Huels,Health Care,2002
+Huels,Health Care,2003
+Huels,Technology,2003
+Huels,Technology,2004
+Huels,Technology,2004
+Huels,Technology,2005
+Huels,Health Care,2005
+Huels,Finance,2006
+Huels,Health Care,2006
+Huels,Technology,2007
+Huels,Technology,2007
+Huels,Technology,2008
+Huels,Finance,2008
+Huels,Finance,2009
+Huels,Finance,2009
+Huels,Finance,1980
+Huels,Health Care,1980
+Huels,Technology,1981
+Huels,Health Care,1981
+Huels,Health Care,1982
+Huels,Technology,1982
+Huels,Health Care,1983
+Huels,Finance,1983
+Huels,Technology,1984
+Huels,Finance,1984
+Huels,Finance,1985
+Huels,Technology,1985
+Huels,Technology,1986
+Huels,Health Care,1986
+Huels,Technology,1987
+Huels,Health Care,1987
+Huels,Health Care,1988
+Huels,Technology,1988
+Huels,Health Care,1989
+Huels,Technology,1989
+Huels,Technology,1990
+Huels,Health Care,1990
+Huels,Technology,1991
+Huels,Finance,1991
+Huels,Finance,1992
+Huels,Health Care,1992
+Huels,Finance,1993
+Huels,Technology,1993
+Huels,Finance,1994
+Huels,Finance,1994
+Huels,Health Care,1995
+Huels,Health Care,1995
+Huels,Health Care,1996
+Huels,Technology,1996
+Huels,Technology,1997
+Huels,Finance,1997
+Huels,Finance,1998
+Huels,Technology,1998
+Huels,Finance,1999
+Huels,Health Care,1999
+Huels,Finance,1980
+Huels,Finance,1980
+Huels,Finance,1981
+Huels,Finance,1981
+Huels,Health Care,1982
+Huels,Health Care,1982
+Huels,Health Care,1983
+Huels,Finance,1983
+Huels,Technology,1984
+Huels,Technology,1984
+Huels,Technology,1985
+Huels,Finance,1985
+Huels,Technology,1986
+Huels,Technology,1986
+Huels,Health Care,1987
+Huels,Finance,1987
+Huels,Technology,1988
+Huels,Technology,1988
+Huels,Technology,1989
+Huels,Technology,1989
+Huels,Technology,1990
+Huels,Technology,1990
+Huels,Finance,1991
+Huels,Health Care,1991
+Huels,Finance,1992
+Huels,Finance,1992
+Huels,Health Care,1993
+Huels,Finance,1993
+Huels,Health Care,1994
+Huels,Health Care,1994
+Huels,Finance,1995
+Huels,Finance,1995
+Huels,Technology,1996
+Huels,Finance,1996
+Huels,Finance,1997
+Huels,Technology,1997
+Huels,Finance,1998
+Huels,Finance,1998
+Huels,Health Care,1999
+Huels,Health Care,1999
+Huels,Health Care,2000
+Huels,Finance,2000
+Huels,Health Care,2001
+Huels,Technology,2001
+Huels,Technology,2002
+Huels,Health Care,2002
+Huels,Technology,2003
+Huels,Technology,2003
+Huels,Technology,2004
+Huels,Health Care,2004
+Evercorp,Technology,1980
+Evercorp,Finance,1980
+Evercorp,Technology,1981
+Evercorp,Finance,1981
+Evercorp,Health Care,1982
+Evercorp,Health Care,1982
+Evercorp,Technology,1983
+Evercorp,Finance,1983
+Evercorp,Technology,1984
+Evercorp,Technology,1984
+Evercorp,Technology,1985
+Evercorp,Health Care,1985
+Evercorp,Finance,1986
+Evercorp,Health Care,1986
+Evercorp,Finance,1987
+Evercorp,Technology,1987
+Evercorp,Finance,1988
+Evercorp,Health Care,1988
+Evercorp,Health Care,1989
+Evercorp,Finance,1989
+Evercorp,Finance,1990
+Evercorp,Finance,1990
+Evercorp,Finance,1991
+Evercorp,Health Care,1991
+Evercorp,Finance,1992
+Evercorp,Health Care,1992
+Evercorp,Technology,1993
+Evercorp,Finance,1993
+Evercorp,Health Care,1994
+Evercorp,Finance,1994
+Evercorp,Health Care,1995
+Evercorp,Health Care,1995
+Evercorp,Finance,1996
+Evercorp,Health Care,1996
+Evercorp,Technology,1997
+Evercorp,Finance,1997
+Evercorp,Finance,1998
+Evercorp,Health Care,1998
+Evercorp,Finance,1999
+Evercorp,Health Care,1999
+Evercorp,Technology,2000
+Evercorp,Technology,2000
+Evercorp,Health Care,2001
+Evercorp,Technology,2001
+Evercorp,Health Care,2002
+Evercorp,Health Care,2002
+Evercorp,Health Care,2003
+Evercorp,Finance,2003
+Evercorp,Finance,2004
+Evercorp,Health Care,2004
+Lozark,Health Care,1980
+Lozark,Finance,1980
+Lozark,Finance,1981
+Lozark,Technology,1981
+Lozark,Health Care,1982
+Lozark,Technology,1982
+Lozark,Health Care,1983
+Lozark,Technology,1983
+Lozark,Technology,1984
+Lozark,Technology,1984
+Lozark,Technology,1985
+Lozark,Technology,1985
+Lozark,Technology,1986
+Lozark,Finance,1986
+Lozark,Health Care,1987
+Lozark,Health Care,1987
+Lozark,Health Care,1988
+Lozark,Technology,1988
+Lozark,Finance,1989
+Lozark,Finance,1989
+Lozark,Health Care,1990
+Lozark,Finance,1990
+Lozark,Technology,1991
+Lozark,Health Care,1991
+Lozark,Technology,1992
+Lozark,Health Care,1992
+Lozark,Technology,1993
+Lozark,Technology,1993
+Lozark,Finance,1994
+Lozark,Finance,1994
+Lozark,Health Care,1995
+Lozark,Health Care,1995
+Lozark,Health Care,1996
+Lozark,Health Care,1996
+Lozark,Finance,1997
+Lozark,Health Care,1997
+Lozark,Technology,1998
+Lozark,Health Care,1998
+Lozark,Health Care,1999
+Lozark,Health Care,1999
+Lozark,Finance,2000
+Lozark,Technology,2000
+Lozark,Finance,2001
+Lozark,Health Care,2001
+Lozark,Technology,2002
+Lozark,Technology,2002
+Lozark,Finance,2003
+Lozark,Finance,2003
+Lozark,Technology,2004
+Lozark,Technology,2004
+Lozark,Health Care,2005
+Lozark,Finance,2005
+Lozark,Technology,2006
+Lozark,Finance,2006
+Lozark,Finance,2007
+Lozark,Finance,2007
+Lozark,Finance,2008
+Lozark,Technology,2008
+Lozark,Finance,2009
+Lozark,Health Care,2009
+Lozark,Health Care,1980
+Lozark,Finance,1980
+Lozark,Technology,1981
+Lozark,Health Care,1981
+Lozark,Finance,1982
+Lozark,Health Care,1982
+Lozark,Technology,1983
+Lozark,Health Care,1983
+Lozark,Health Care,1984
+Lozark,Health Care,1984
+Lozark,Health Care,1985
+Lozark,Technology,1985
+Lozark,Technology,1986
+Lozark,Finance,1986
+Lozark,Finance,1987
+Lozark,Technology,1987
+Lozark,Health Care,1988
+Lozark,Health Care,1988
+Lozark,Technology,1989
+Lozark,Finance,1989
+Lozark,Health Care,1990
+Lozark,Technology,1990
+Lozark,Health Care,1991
+Lozark,Health Care,1991
+Lozark,Health Care,1992
+Lozark,Technology,1992
+Lozark,Technology,1993
+Lozark,Finance,1993
+Lozark,Finance,1994
+Lozark,Technology,1994
+Lozark,Technology,1995
+Lozark,Health Care,1995
+Lozark,Technology,1996
+Lozark,Finance,1996
+Lozark,Technology,1997
+Lozark,Finance,1997
+Lozark,Health Care,1998
+Lozark,Health Care,1998
+Lozark,Finance,1999
+Lozark,Technology,1999
